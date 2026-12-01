@@ -84,7 +84,7 @@
 }
 
 .dark {
-  /* HotCol ESS — cool teal-cyan dark, not grayscale */
+  /* HostPilot ESS — cool teal-cyan dark, not grayscale */
   --background: oklch(0.16 0.025 240);
   --foreground: oklch(0.97 0.01 210);
   --card: oklch(0.21 0.03 240);

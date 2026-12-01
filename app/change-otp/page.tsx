@@ -134,7 +134,7 @@ export default function ChangeOtpPage() {
             <span className="text-sm font-bold tracking-tight">HC</span>
           </div>
           <p className="text-[10px] font-medium uppercase tracking-[0.22em] text-cyan-300 md:text-xs">
-            HotCol Employee
+            HostPilot Employee
           </p>
           <h1 className="mt-2 text-3xl font-semibold tracking-tight text-foreground sm:text-4xl">
             Set a new portal code

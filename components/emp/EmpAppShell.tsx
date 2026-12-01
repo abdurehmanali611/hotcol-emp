@@ -135,7 +135,7 @@ export function EmpAppShell({
                 HC
               </span>
               <p className="text-[10px] font-medium uppercase tracking-[0.2em] text-cyan-300/90">
-                HotCol · ESS
+                HostPilot · ESS
               </p>
             </div>
           </div>
