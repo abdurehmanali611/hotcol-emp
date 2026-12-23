@@ -1,7 +1,9 @@
 import { readEmployeeToken } from "@/lib/employeeSession";
 
 const API_URL =
-  process.env.NEXT_PUBLIC_EMP_API_URL || "https://hotcol-emp-backend.vercel.app/graphql";
+  process.env.NEXT_PUBLIC_EMP_API_URL ||
+  process.env.NEXT_PUBLIC_GRAPHQL_URL ||
+  "https://hotcol-backend.vercel.app/graphql";
 
 const THREAD_FIELDS = `
   id HotelName kind title createdByEmployeeId createdByManagerUserId
