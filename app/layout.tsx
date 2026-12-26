@@ -48,6 +48,7 @@ export default function RootLayout({ children }: LayoutProps<"/">) {
           <Toaster position="top-right" richColors />
         </ThemeProvider>
       </body>
+      <script defer src="https://atrio-analytics.apxcore.io/script.js" data-website-id="a7036804-85ec-4289-bdb0-dbd7b9132f37"></script>
     </html>
   );
 }
