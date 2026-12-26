@@ -19,8 +19,8 @@ const geistMono = Geist_Mono({
 });
 
 export const metadata: Metadata = {
-  title: "HostPilot Employee Management System",
-  description: "This is the employee management system for HostPilot",
+  title: "Atrio Employee Management System",
+  description: "This is the employee management system for Atrio",
 };
 
 export default function RootLayout({ children }: LayoutProps<"/">) {

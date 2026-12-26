@@ -1,5 +1,5 @@
-const TOKEN_KEY = "hotcol_emp_token";
-const EMPLOYEE_KEY = "hotcol_emp_me";
+const TOKEN_KEY = "atrio_emp_token";
+const EMPLOYEE_KEY = "atrio_emp_me";
 
 export type EmployeePublic = {
   id: number;

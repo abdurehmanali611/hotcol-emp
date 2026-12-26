@@ -39,7 +39,7 @@ import { cn } from "@/lib/utils";
 
 function initialsFromName(name: string): string {
   const parts = name.trim().split(/\s+/).filter(Boolean);
-  if (parts.length === 0) return "HC";
+  if (parts.length === 0) return "A";
   if (parts.length === 1) return parts[0]!.slice(0, 2).toUpperCase();
   return `${parts[0]![0] ?? ""}${parts[1]![0] ?? ""}`.toUpperCase();
 }
@@ -148,7 +148,7 @@ export default function ProfilePage() {
     setUploading(true);
     try {
       const url = await uploadImageToCloudinary(file, {
-        folder: "hotcol-emp-profiles",
+        folder: "atrio-emp-profiles",
       });
       setImageUrl(url);
       toast.success("Photo ready — save to apply");

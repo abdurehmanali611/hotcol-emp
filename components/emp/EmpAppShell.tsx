@@ -1,6 +1,7 @@
 "use client";
 
 import type { ReactNode } from "react";
+import Image from "next/image";
 import Link from "next/link";
 import { ArrowLeft } from "lucide-react";
 import { cn } from "@/lib/utils";
@@ -10,7 +11,7 @@ function initialsFromName(name: string): string {
     .trim()
     .split(/\s+/)
     .filter(Boolean);
-  if (parts.length === 0) return "HC";
+  if (parts.length === 0) return "A";
   if (parts.length === 1) return parts[0]!.slice(0, 2).toUpperCase();
   return `${parts[0]![0] ?? ""}${parts[1]![0] ?? ""}`.toUpperCase();
 }
@@ -131,11 +132,15 @@ export function EmpAppShell({
               ) : null}
             </div>
             <div className="mt-1 flex items-center gap-1.5">
-              <span className="inline-flex h-4 w-4 items-center justify-center rounded bg-linear-to-br from-cyan-400 to-emerald-400 text-[8px] font-bold text-slate-950 ring-1 ring-cyan-300/40">
-                HC
-              </span>
+              <Image
+                src="/assets/atrio-icon.png"
+                alt=""
+                width={16}
+                height={16}
+                className="h-4 w-4 rounded object-cover"
+              />
               <p className="text-[10px] font-medium uppercase tracking-[0.2em] text-cyan-300/90">
-                HostPilot · ESS
+                Atrio · ESS
               </p>
             </div>
           </div>

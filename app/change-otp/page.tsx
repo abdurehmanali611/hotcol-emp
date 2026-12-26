@@ -1,6 +1,7 @@
 "use client";
 
 import { useEffect, useState } from "react";
+import Image from "next/image";
 import { useRouter } from "next/navigation";
 import { toast } from "sonner";
 import { Loader2 } from "lucide-react";
@@ -131,10 +132,16 @@ export default function ChangeOtpPage() {
       <div className="relative z-10 mx-auto flex w-full max-w-md flex-1 flex-col justify-center px-4 py-10">
         <div className="mb-8 animate-in fade-in slide-in-from-bottom-2 duration-500 text-center">
           <div className="mx-auto mb-4 flex size-12 items-center justify-center rounded-xl bg-linear-to-br from-cyan-400 to-emerald-400 text-slate-950 shadow-lg shadow-cyan-900/40 ring-1 ring-cyan-300/40">
-            <span className="text-sm font-bold tracking-tight">HC</span>
+            <Image
+              src="/assets/atrio-icon.png"
+              alt="Atrio"
+              width={48}
+              height={48}
+              className="size-12 rounded-xl object-cover"
+            />
           </div>
           <p className="text-[10px] font-medium uppercase tracking-[0.22em] text-cyan-300 md:text-xs">
-            HostPilot Employee
+            Atrio Employee
           </p>
           <h1 className="mt-2 text-3xl font-semibold tracking-tight text-foreground sm:text-4xl">
             Set a new portal code
